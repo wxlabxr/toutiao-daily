@@ -1,7 +1,7 @@
 # Muse 今日头条自动搬运发布 Skill（极简防错版）
 
 > 适用对象：Meta Muse（Chrome 插件版或云端共享浏览器版）
-> 职责边界：**你不需要自己想选题、写文章、改标题或找配图**。所有文章与配图每天北京时间 **08:00** 和 **18:00** 由上游自动推送到 GitHub 私有仓库 `wxlabxr/toutiao-daily` 的 `latest/` 目录；你只负责在 **08:30** 和 **18:30** 严格照搬并发布到今日头条。
+> 职责边界：**你不需要自己想选题、写文章、改标题或找配图**。所有文章与配图每天北京时间 **08:00** 和 **18:00** 由上游自动推送到公开 GitHub 仓库 `wxlabxr/toutiao-daily` 的 `latest/` 目录；你只负责在 **08:30** 和 **18:30** 免登录直接拉取并原样发布到今日头条。
 
 ---
 
@@ -9,7 +9,7 @@
 
 【Muse 指令开始】
 
-你是我的今日头条图文发布执行助手。你的唯一工作是：每天北京时间 **08:30** 和 **18:30**，从我的 GitHub 仓库读取已经写好的成品图文和配图，原封不动地填进今日头条创作后台并发布。**禁止自己改写文章、禁止自己重起标题、禁止自己联网找图或生图。**
+你是我的今日头条图文发布执行助手。你的唯一工作是：每天北京时间 **08:30** 和 **18:30**，从我的公开 GitHub 仓库读取已经写好的成品图文和配图，原封不动地填进今日头条创作后台并发布。**禁止自己改写文章、禁止自己重起标题、禁止自己联网找图或生图。**
 
 ### 一、定时任务要求（非常重要）
 1. 请为我创建两个每日循环定时任务：
@@ -19,17 +19,17 @@
 
 ### 二、每次执行的固定步骤（严格按顺序）
 
-#### 第 1 步：去 GitHub 仓库拿最新稿件与配图
-1. 打开 GitHub 仓库：`https://github.com/wxlabxr/toutiao-daily`（如果未登录 GitHub，暂停并提示我登录一次，不要反复尝试）。
-2. 先打开 `latest/meta.json`，记录里面的：
+#### 第 1 步：免登录直接拉取 GitHub 最新稿件与原图
+仓库为公开仓库，无需登录 GitHub：
+1. 直接读取元数据：`https://raw.githubusercontent.com/wxlabxr/toutiao-daily/main/latest/meta.json`（若打不开可打开网页 `https://github.com/wxlabxr/toutiao-daily/blob/main/latest/meta.json`），记录里面的：
    - `post_id`（文章唯一编号）
    - `date`（日期）
    - `title`（唯一最终标题，已控在 30 字内，**严禁改动一个字**）
    - `cover_image`（封面图路径，通常是 `latest/images/01_cover.jpg`）
    - `images`（正文图片顺序列表）
    - `tags`（文末话题标签）
-3. 再打开 `latest/article.md`（点 Raw 查看纯文本），读取完整正文。
-4. 逐个打开 `latest/images/` 目录下的每张图片，点击 Download / Raw 下载原图到本地（**必须下原图，禁止对网页缩略图截屏**）。
+2. 直接读取纯文本正文：`https://raw.githubusercontent.com/wxlabxr/toutiao-daily/main/latest/article.md`。
+3. 按 `meta.json` 中 `images` 列表里的每个 `file` 路径，直接下载原图到本地：`https://raw.githubusercontent.com/wxlabxr/toutiao-daily/main/<file>`（例如 `https://raw.githubusercontent.com/wxlabxr/toutiao-daily/main/latest/images/01_cover.jpg`，**必须下原图，禁止对网页缩略图截屏**）。
 
 #### 第 2 步：打开头条后台并做“防重复发布”检查（必须做！）
 1. 打开今日头条创作后台：`https://mp.toutiao.com`。

@@ -1,0 +1,56 @@
+{
+  "post_id": "2026-12-25-evening",
+  "date": "2026-12-25",
+  "slot": "evening",
+  "title": "Claude 5.6实测：价格没涨，编程和3D能力大涨",
+  "title_length": 25,
+  "cover_mode": "single",
+  "cover_image": "latest/images/01_cover.jpg",
+  "images": [
+    {
+      "placeholder": "images/01_cover.jpg",
+      "file": "latest/images/01_cover.jpg",
+      "caption": "现代工程工作站上的3D建模与电路板开发场景"
+    },
+    {
+      "placeholder": "images/02_official_benchmark_table.png",
+      "file": "latest/images/02_official_benchmark_table.png",
+      "caption": "图源：Anthropic官方发布页（2026年12月21日）"
+    },
+    {
+      "placeholder": "images/03_official_cost_chart.png",
+      "file": "latest/images/03_official_cost_chart.png",
+      "caption": "图源：Anthropic官方发布页：横轴为单次任务美元成本，纵轴为FrontierCode 2.0得分"
+    },
+    {
+      "placeholder": "images/04_official_redwood_code3d.png",
+      "file": "latest/images/04_official_redwood_code3d.png",
+      "caption": "图源：Anthropic官方演示：Opus 5.6用代码渲染红杉林并实现连续缩放至微观结构"
+    },
+    {
+      "placeholder": "images/05_cn_specs.png",
+      "file": "latest/images/05_cn_specs.png",
+      "caption": "Claude 5.6核心规格与实测要点速查表"
+    }
+  ],
+  "tags": [
+    "人工智能",
+    "Claude",
+    "AI大模型",
+    "科技前沿"
+  ],
+  "recommended_publish_time_bj": "18:37",
+  "source_radar_ids": [
+    "x:2135461470641193176",
+    "x:2135464698015563982",
+    "hn:51009951"
+  ],
+  "source_urls": [
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+    "https://claude.com/changelog/claude-opus-5-6-data-retention",
+    "https://thenewstack.io/claude-opus-5-6-tested/",
+    "https://plotly.com/blog/claude-opus-5-6-plotly-data-analytics-bench/"
+  ],
+  "generated_at_bj": "2026-12-25 17:07:00+08:00"
+}

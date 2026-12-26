@@ -1,57 +1,58 @@
 {
-  "post_id": "2026-12-26-morning",
+  "post_id": "2026-12-26-evening",
   "date": "2026-12-26",
-  "slot": "morning",
-  "title": "腾讯混元Hy4.1 flash开源：价格不变，可操作电脑",
-  "title_length": 28,
+  "slot": "evening",
+  "title": "蚂蚁百灵Ling-3.3开源：幻觉降40%，适配平头哥芯片",
+  "title_length": 29,
   "cover_mode": "single",
   "cover_image": "latest/images/01_cover.jpg",
   "images": [
     {
       "placeholder": "images/01_cover.jpg",
       "file": "latest/images/01_cover.jpg",
-      "caption": "日常办公、前端视觉生成与桌面自动操作是Hy4.1 flash本轮升级的核心落点"
+      "caption": "图源：蚂蚁百灵官方技术博客（Ling-3.3-flash从静态参考图生成交互网页演示）"
     },
     {
-      "placeholder": "images/02_official_workindex_zh.png",
-      "file": "latest/images/02_official_workindex_zh.png",
-      "caption": "图源：腾讯混元官方GitHub仓库（内部WorkIndex 2.0得分与单任务成本对比）"
+      "placeholder": "images/02_official_aa_index.png",
+      "file": "latest/images/02_official_aa_index.png",
+      "caption": "图源：蚂蚁百灵官方博客引用Artificial Analysis Intelligence Index v5.1.1榜单"
     },
     {
-      "placeholder": "images/03_official_dfly2_arch.png",
-      "file": "latest/images/03_official_dfly2_arch.png",
-      "caption": "图源：腾讯混元官方GitHub仓库（内置5层投机解码草稿模型DFly2.1结构图）"
+      "placeholder": "images/03_official_3d_demos.jpg",
+      "file": "latest/images/03_official_3d_demos.jpg",
+      "caption": "图源：蚂蚁百灵官方技术博客（Ling-3.3-flash从参考图生成3D互动世界演示）"
     },
     {
-      "placeholder": "images/04_official_bpb_chart.png",
-      "file": "latest/images/04_official_bpb_chart.png",
-      "caption": "图源：腾讯混元官方GitHub仓库（内部代码与Agent验证集BPB与激活参数对比，越低越好）"
+      "placeholder": "images/04_official_arch.png",
+      "file": "latest/images/04_official_arch.png",
+      "caption": "图源：蚂蚁百灵官方技术博客（Ling-3.3-flash 72层63 KDA + 9 CSA混合注意力架构图）"
     },
     {
-      "placeholder": "images/05_cn_hy41_specs.png",
-      "file": "latest/images/05_cn_hy41_specs.png",
-      "caption": "腾讯混元Hy4.1 flash核心规格、早期独立评测、硬件门槛与商用许可速查表"
+      "placeholder": "images/05_cn_ling33_specs.png",
+      "file": "latest/images/05_cn_ling33_specs.png",
+      "caption": "蚂蚁百灵Ling-3.3-flash开源核心规格、独立评测、API定价与部署门槛速查表"
     }
   ],
   "tags": [
     "人工智能",
-    "腾讯混元",
+    "蚂蚁百灵",
     "开源大模型",
     "国产芯片",
-    "AI办公"
+    "AIAgent"
   ],
-  "recommended_publish_time_bj": "08:37",
+  "recommended_publish_time_bj": "18:37",
   "source_radar_ids": [
-    "github:Tencent-Hunyuan/Hy4.1-flash"
+    "hf:model:inclusionAI/Ling-3.3-flash",
+    "rd:t3_1yt9ppy"
   ],
   "source_urls": [
-    "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-    "https://huggingface.co/tencent/Hy4.1-flash",
-    "https://hunyuan.tencent.com/model/hy-model/update-log",
-    "https://recipes.vllm.ai/tencent/Hy4.1-flash",
-    "https://www.metax-tech.com/en/ndetail/12726.html",
-    "https://felloai.com/tencent-hy4-flash/",
-    "https://www.ithome.com/1/046/799.htm"
+    "https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash",
+    "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "https://huggingface.co/inclusionAI/Ling-3.3-flash-dspark",
+    "https://artificialanalysis.ai/models/ling-3-3-flash",
+    "https://www.businesswire.com/news/home/20261225944009/en/Ant-Group-Open-Sources-Ling-3.3-flash-with-Major-Agentic-Gains-and-Up-to-2.75x-Throughput-at-the-Same-Model-Scale",
+    "https://www.bjnews.com.cn/detail/1798260168129048.html",
+    "https://www.orcarouter.ai/zh-CN/blog/ling-3-3-flash-price-card-claim-sheet"
   ],
-  "generated_at_bj": "2026-12-26 08:06:30+08:00"
+  "generated_at_bj": "2026-12-26 18:09:00+08:00"
 }

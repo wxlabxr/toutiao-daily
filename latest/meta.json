@@ -1,55 +1,57 @@
 {
-  "post_id": "2026-12-25-evening",
-  "date": "2026-12-25",
-  "slot": "evening",
-  "title": "智谱开源GLM-5.4：754B循环架构，首日适配国产芯片",
-  "title_length": 29,
+  "post_id": "2026-12-26-morning",
+  "date": "2026-12-26",
+  "slot": "morning",
+  "title": "腾讯混元Hy4.1 flash开源：价格不变，可操作电脑",
+  "title_length": 28,
   "cover_mode": "single",
   "cover_image": "latest/images/01_cover.jpg",
   "images": [
     {
       "placeholder": "images/01_cover.jpg",
       "file": "latest/images/01_cover.jpg",
-      "caption": "图源：Z.ai官方技术博客（GLM-5.4零素材纯代码实时渲染画面）"
+      "caption": "日常办公、前端视觉生成与桌面自动操作是Hy4.1 flash本轮升级的核心落点"
     },
     {
-      "placeholder": "images/02_official_loop_arch.png",
-      "file": "latest/images/02_official_loop_arch.png",
-      "caption": "图源：vLLM官方技术博客（GLM-5.4 78层权重执行106层计算的Loop解码结构）"
+      "placeholder": "images/02_official_workindex_zh.png",
+      "file": "latest/images/02_official_workindex_zh.png",
+      "caption": "图源：腾讯混元官方GitHub仓库（内部WorkIndex 2.0得分与单任务成本对比）"
     },
     {
-      "placeholder": "images/03_official_ablation.jpg",
-      "file": "latest/images/03_official_ablation.jpg",
-      "caption": "图源：智谱AI开放文档（30B同参数规模下引入Loop循环结构的消融对比）"
+      "placeholder": "images/03_official_dfly2_arch.png",
+      "file": "latest/images/03_official_dfly2_arch.png",
+      "caption": "图源：腾讯混元官方GitHub仓库（内置5层投机解码草稿模型DFly2.1结构图）"
     },
     {
-      "placeholder": "images/04_official_winrate.jpg",
-      "file": "latest/images/04_official_winrate.jpg",
-      "caption": "图源：智谱AI开放文档（200个真实编程任务场景下的盲测胜率统计）"
+      "placeholder": "images/04_official_bpb_chart.png",
+      "file": "latest/images/04_official_bpb_chart.png",
+      "caption": "图源：腾讯混元官方GitHub仓库（内部代码与Agent验证集BPB与激活参数对比，越低越好）"
     },
     {
-      "placeholder": "images/05_cn_deploy_specs.png",
-      "file": "latest/images/05_cn_deploy_specs.png",
-      "caption": "GLM-5.4开源核心规格、量化实测与首日硬件适配速查表"
+      "placeholder": "images/05_cn_hy41_specs.png",
+      "file": "latest/images/05_cn_hy41_specs.png",
+      "caption": "腾讯混元Hy4.1 flash核心规格、早期独立评测、硬件门槛与商用许可速查表"
     }
   ],
   "tags": [
     "人工智能",
-    "智谱AI",
+    "腾讯混元",
     "开源大模型",
-    "国产芯片"
+    "国产芯片",
+    "AI办公"
   ],
-  "recommended_publish_time_bj": "18:37",
+  "recommended_publish_time_bj": "08:37",
   "source_radar_ids": [
-    "hn:51023701"
+    "github:Tencent-Hunyuan/Hy4.1-flash"
   ],
   "source_urls": [
-    "https://huggingface.co/zai-org/GLM-5.4",
-    "https://z.ai/blog/glm-5.4",
-    "https://docs.bigmodel.cn/cn/guide/models/glm-5.4",
-    "https://docs.z.ai/guides/overview/pricing",
-    "https://vllm.ai/blog/2026-12-23-glm54-day0",
-    "https://huggingface.co/RadixArk/GLM-5.4-MXFP4-FP8"
+    "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+    "https://huggingface.co/tencent/Hy4.1-flash",
+    "https://hunyuan.tencent.com/model/hy-model/update-log",
+    "https://recipes.vllm.ai/tencent/Hy4.1-flash",
+    "https://www.metax-tech.com/en/ndetail/12726.html",
+    "https://felloai.com/tencent-hy4-flash/",
+    "https://www.ithome.com/1/046/799.htm"
   ],
-  "generated_at_bj": "2026-12-25 18:19:00+08:00"
+  "generated_at_bj": "2026-12-26 08:06:30+08:00"
 }
